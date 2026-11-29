@@ -1,0 +1,6 @@
+# 原始材料含同门隐私，不入库、不外传
+raw/**
+!raw/**/
+!raw/**/.gitkeep
+distill/out/*
+!distill/out/.gitkeep
