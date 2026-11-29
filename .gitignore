@@ -5,9 +5,8 @@ raw/**
 distill/out/*
 !distill/out/.gitkeep
 
-# 打包的中间目录（和 zengyan/ 重复），只保留 zip
-dist/pkg/*
-!dist/pkg/使用说明.md
+# 打包产物与中间目录，只在本地生成，不入库
+dist/
 
 # macOS
 .DS_Store
