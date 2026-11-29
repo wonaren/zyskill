@@ -4,3 +4,10 @@ raw/**
 !raw/**/.gitkeep
 distill/out/*
 !distill/out/.gitkeep
+
+# 打包的中间目录（和 zengyan/ 重复），只保留 zip
+dist/pkg/*
+!dist/pkg/使用说明.md
+
+# macOS
+.DS_Store
